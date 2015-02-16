@@ -1,3 +1,4 @@
+```code
 // it checks this array => [ { "foo": [{},{},{},...] }, { "foo": [{},{},{},...] }, { "foo": [{},{},{},...] }, ... ]
 function foo (r, w){
 	var data = foo; // read data from ui editor
@@ -21,3 +22,4 @@ function foo (r, w){
 		}
 	}
 }
+```
